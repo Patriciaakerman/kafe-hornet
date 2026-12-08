@@ -1,0 +1,363 @@
+/* Kafé Hörnet: färger och typsitt
+Bakgrund: #FBF7F2 (varm vit)
+Text: #2B2118 (mörkbrun)
+Accent (knappar, länkar, priser): #B5502B (terrakotta)
+Accent mörk (hover): #8F3E20
+Grön (etiketter, bekräftelse): #5E7F5A
+Ljus ruta: #F1E8DC
+Kort: vit §d 1 px ram #E6DCCF, hörnradie 12 px
+Fel: #C0392B
+Rubriker: Georgia, serif
+Brödtext: system-ui / Helvetica / Arial, 18 px, radavstånd 1,6
+Max innehållsbredd: 1100 px, centrerad, 24 px marginal i sidled
+Knapp: accentfärg, vit text, 12 px / 24 px padding, hörnradie 8 px
+Brytpunkt mobil: under 700 px
+*/
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 18px;
+  font-family: system-ui, Helvetica, Arial;
+  line-height: 1.6;
+  max-width: 1100px;
+  margin: 0 auto;
+  color: #2b2118;
+  background-color: #fbf7f2;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 25px 24px;
+  background-color: #fbf7f2;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+  color: #2b2118;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+h3 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.hero-title {
+  font-size: 3rem;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 32px;
+  margin-bottom: 80px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero img {
+  min-width: 0;
+  margin-right: 25px;
+  flex: 1;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+a {
+  color: #b5502b;
+}
+
+/* Mobil */
+header {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  margin: 24px;
+}
+
+.menu-button {
+  display: inline-block;
+  align-self: center;
+  padding: 8px 16px;
+  color: #2b2118;
+  background: transparent;
+  border: 1px solid #e6dccf;
+  border-radius: 12px;
+  font: inherit;
+  cursor: pointer;
+}
+
+nav.open {
+  display: flex;
+}
+
+.booking-layout {
+  display: flex;
+  gap: 48px;
+  align-items: start;
+  flex-direction: column;
+}
+
+nav {
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+nav a {
+  display: block;
+  padding: 8px 12px;
+  color: #2b2118;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+nav a.active {
+  text-decoration: underline;
+  text-decoration-color: #b5502b;
+}
+
+nav a:hover {
+  color: #2b2118;
+  text-decoration: underline #b5502b;
+}
+
+a:hover {
+  color: #8f3e20;
+}
+
+.card {
+  margin-bottom: 16px;
+  padding: 16px 24px;
+  background-color: #ffffff;
+  border: 1px solid #e6dccf;
+  border-radius: 12px;
+  flex: 1;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-row {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: #2b2118;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 12px;
+  height: auto;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  color: #fbf7f2;
+  font-weight: bold;
+  text-decoration: none;
+  background-color: #b5502b;
+  border-radius: 8px;
+}
+
+.button:hover {
+  background-color: #8f3e20;
+  color: #fbf7f2;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 100rem;
+  margin: 0;
+  padding: 24px 32px;
+  background-color: #f1e8dc;
+}
+
+footer h2 {
+  margin-bottom: 0;
+  font-size: 1rem;
+}
+
+footer section {
+  flex: 1;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  font-family: system-ui, Helvetica, Arial;
+  font-size: 1rem;
+  border: 1px solid #c9d1da;
+  border-radius: 8px;
+}
+
+.open-now {
+  background-color: #f1e8dc;
+  padding: 32px;
+  border-radius: 12px;
+  margin-top: 80px;
+}
+
+.copyright {
+  font-size: 0.9rem;
+  color: #6f6257;
+}
+
+.pris {
+  color: #b5502b;
+  font-weight: bold;
+}
+
+.menu-item {
+  border-bottom: 1px solid #e6dccf;
+  padding: 16px 0;
+}
+
+.menu-item-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.menu-item-heading h4 {
+  margin: 0;
+}
+
+.menu-item-title {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+main > button {
+  padding: 12px 24px;
+  border: 1px solid #e6dccf;
+  border-radius: 999px;
+  background-color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.etikett {
+  padding: 4px 10px;
+  color: #fff;
+  background-color: #5e7f5a;
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+
+main > button:first-of-type {
+  color: #fff;
+  background-color: #2b2118;
+}
+
+main > h3 {
+  margin-top: 48px;
+  margin-bottom: 16px;
+}
+
+.menu-item p {
+  margin: 8px 0 0;
+  color: #6f6257;
+}
+
+.booking-info {
+  background-color: #f1e8dc;
+  padding: 32px;
+  border-radius: 12px;
+}
+
+.booking-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.booking-form form p {
+  margin: 0 0 20px;
+}
+
+.booking-form input,
+.booking-form textarea {
+  padding: 16px;
+  border-color: #c9b9a8;
+}
+
+.booking-form > h1 {
+  font-size: 3rem;
+  margin-bottom: 24px;
+}
+
+.booking-form button {
+  padding: 12px 24px;
+  color: #fff;
+  background-color: #b5502b;
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Dator */
+@media (min-width: 700px) {
+  .menu-button {
+    display: none;
+  }
+
+  header {
+    flex-direction: row;
+    color: #e6dccf;
+    max-width: 1100px;
+    border-bottom: 1px solid #e6dccf;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+  }
+
+  .hero,
+  .card-row,
+  footer {
+    flex-direction: row;
+  }
+
+  .hero {
+    align-items: center;
+  }
+
+  .booking-layout {
+    flex-direction: row;
+  }
+}

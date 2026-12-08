@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boka bord</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Kafé hörnet</h1>
+      <button class="menu-button" type="button" aria-expanded="false">
+        Meny
+        <div aria-hidden="true">☰</div>
+      </button>
+      <nav>
+        <a href="index.html">Start</a>
+        <a href="menu.html">Meny</a>
+        <a href="booking.html" class="active">Boka bord</a>
+      </nav>
+    </header>
+    <main>
+      <div class="booking-layout">
+        <section class="booking-form">
+          <h1>Boka bord</h1>
+          <p>
+            Fyll i formuläret så bekräftar vi via e-post inom en timme under
+            öppettid. Sällskap över 8 personer: ring oss.
+          </p>
+          <form>
+            <p>
+              <label for="name">Namn</label>
+              <input type="text" id="name" required />
+            </p>
+            <p>
+              <label for="email">E-post</label>
+              <input type="email" id="email" required />
+            </p>
+            <p>
+              <label for="date">Datum</label>
+              <input type="date" id="date" required />
+            </p>
+            <p>
+              <label for="time">Tid</label>
+              <input type="time" id="time" required />
+            </p>
+            <p>
+              <label for="people">Antal personer</label>
+              <input type="text" id="people" required />
+            </p>
+            <p>
+              <label for="message">Meddelande (frivilligt)</label>
+              <textarea id="message"></textarea>
+            </p>
+            <p>
+              <button>Skicka bokning</button>
+            </p>
+          </form>
+        </section>
+        <aside class="booking-info">
+          <h2>Bra att veta</h2>
+          <ul>
+            <li>Bordet hålls i 15 minuter efter bokad tid.</li>
+            <li>Vi har barnstolar och plats för barnvagn.</li>
+            <li>Hundar är välkomna på uteserveringen.</li>
+          </ul>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <section>
+        <h2>Hitta hit</h2>
+        <p>
+          Hörngatan 12, 118 65 Stockholm. Två minuter från Mariatorgets
+          tunnelbana. © Kafé Hörnet 2026
+        </p>
+      </section>
+      <section>
+        <h2>Öppettider</h2>
+        <p>Måndag-fredag 07.30-18.00 Lördag-söndag 09.00-17.00</p>
+      </section>
+      <section>
+        <h2>Kontakt</h2>
+        <a href="mailto:hej@kafehornet.example">hej@kafehornet.example</a>
+        <p>08-123 456 78</p>
+      </section>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

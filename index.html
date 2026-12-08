@@ -1,18 +1,95 @@
 <!doctype html>
-<html>
-  lang="sv">
+<html lang="sv">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Fika som på farmors tid</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>Fika som på farmors tid</h1>
-    <p>Nybakat varje morgon, kaffe från ett litet rosteri i Järna och ett hörn som alltid är ledigt för dig. </p>
-    <p>Välkommen in.</p>
-   
-    <h2>
-    <ul>
+    <header>
+      <h1>Kafé Hörnet</h1>
+      <button class="menu-button" type="button" aria-expanded="false">
+        Meny <span aria-hidden="true">☰</span>
+      </button>
+      <nav>
+        <a href="index.html" class="active">Start</a>
+        <a href="menu.html">Meny</a>
+        <a href="booking.html">Boka bord</a>
+      </nav>
+    </header>
 
-    </ul>
+    <main>
+      <section class="hero">
+        <div class="hero-text">
+          <h2 class="hero-title">Fika som på farmors tid</h2>
+
+          <p>
+            Nybakat varje morgon, kaffe från ett litet rosteri i Järna och ett
+            hörn som alltid är ledigt för dig. Välkommen in.
+          </p>
+          <a href="booking.html" class="button">Boka bord </a>
+        </div>
+        <img src="images/hero.jpg" alt="kaféets hörn med fönsterbord" />
+      </section>
+      <section>
+        <h2>Veckans favoriter</h2>
+        <div class="card-row">
+          <div class="card">
+            <img src="images/cinnamon-bun.jpg" alt="Kanelbulle" />
+            <h3>Kanelbulle</h3>
+            <p>Kanel i degen, pärlsocker på toppen. Bakad kl 06.30</p>
+            <p class="pris">38 kr</p>
+          </div>
+
+          <div class="card">
+            <img src="images/latte.jpg" alt="Latte" />
+            <h3>Latte</h3>
+            <p>
+              Dubbel espresso med skummad mjölk. Havremjölk utan extra kostnad.
+            </p>
+            <p class="pris">49 kr</p>
+          </div>
+
+          <div class="card">
+            <img src="images/soup.jpg" alt="Dagens soppa" />
+            <h3>Dagens soppa</h3>
+            <p>Just nu: Rostad tomatsoppa med surdegsbröd och örtolja.</p>
+            <p class="pris">115 kr</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="open-now">
+        <h2>Öppet just nu</h2>
+        <p>
+          Vi har öppet måndag-fredag 07.30-18.00 och helger 09.00-17.00. Du
+          hittar oss på Hörngatan 12, två minuter från Mariatorget.
+        </p>
+        <a href="menu.html">Se hela menyn </a>
+      </section>
+    </main>
+
+    <footer>
+      <section>
+        <h2>Hitta hit</h2>
+        <p>
+          Hörngatan 12, 118 65 Stockholm. Två minuter från Mariatorgets
+          tunnelbana.
+        </p>
+
+        <p class="copyright">© Kafé Hörnet 2026</p>
+      </section>
+      <section>
+        <h2>Öppettider</h2>
+        <p>Måndag-fredag 07.30-18.00 Lördag-söndag 09.00-17.00</p>
+      </section>
+      <section>
+        <h2>Kontakt</h2>
+        <a href="mailto:hej@kafehornet.example">hej@kafehornet.example</a>
+        <p>08-123 456 78</p>
+      </section>
+    </footer>
+    <script src="script.js"></script>
   </body>
 </html>
